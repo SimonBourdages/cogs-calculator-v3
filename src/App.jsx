@@ -99,6 +99,7 @@ function App() {
               contacts={state.contacts}
               apis={state.apis}
               results={results}
+              inputs={{ apis: state.apis, network: state.network, storage: state.storage, other: state.other }}
               onBack={back}
             />
           )}

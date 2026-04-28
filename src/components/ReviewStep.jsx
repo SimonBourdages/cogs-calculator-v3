@@ -47,7 +47,7 @@ function BreakdownBar({ breakdown, fyTotal }) {
   );
 }
 
-export default function ReviewStep({ featureName, contacts, apis, results, onBack }) {
+export default function ReviewStep({ featureName, contacts, apis, results, inputs, onBack }) {
   const { breakdown, fyTotal, monthlyTotal, trace } = results;
   const [showDebug, setShowDebug] = useState(false);
 
@@ -182,7 +182,7 @@ export default function ReviewStep({ featureName, contacts, apis, results, onBac
           </button>
           <button
             className="btn-export"
-            onClick={() => exportExcel(featureName, contacts, apis, results)}
+            onClick={() => exportExcel(featureName, contacts, apis, results, inputs)}
           >
             📗 Excel
           </button>
