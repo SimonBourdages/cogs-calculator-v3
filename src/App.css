@@ -167,10 +167,10 @@ body { background: var(--bg); }
 .btn-start-new { display: flex; align-items: center; gap: 10px; width: 100%; padding: 10px 16px; border: 1px dashed var(--border); border-radius: var(--radius); background: transparent; color: var(--text-secondary); cursor: pointer; font-size: 13px; transition: all 0.15s; }
 .btn-start-new:hover { background: rgba(255,59,48,0.08); color: #ff3b30; border-color: #ff3b30; }
 .confirm-overlay { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.45); display: flex; align-items: center; justify-content: center; z-index: 99999; }
-.confirm-dialog { background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; padding: 28px 32px; max-width: 380px; box-shadow: 0 8px 32px rgba(0,0,0,0.3); }
-.confirm-dialog p { margin: 0 0 20px; color: var(--text-primary); font-size: 14px; line-height: 1.5; }
+.confirm-dialog { background: #ffffff; border: 1px solid var(--border); border-radius: 12px; padding: 28px 32px; max-width: 380px; box-shadow: 0 8px 32px rgba(0,0,0,0.3); }
+.confirm-dialog p { margin: 0 0 20px; color: #1a1a1a; font-size: 14px; line-height: 1.5; }
 .confirm-actions { display: flex; gap: 10px; justify-content: flex-end; }
 .btn-confirm-yes { padding: 8px 18px; border: none; border-radius: var(--radius); background: #ff3b30; color: #fff; cursor: pointer; font-size: 13px; font-weight: 600; }
 .btn-confirm-yes:hover { background: #e0342b; }
-.btn-confirm-no { padding: 8px 18px; border: 1px solid var(--border); border-radius: var(--radius); background: transparent; color: var(--text-primary); cursor: pointer; font-size: 13px; }
+.btn-confirm-no { padding: 8px 18px; border: 1px solid #ccc; border-radius: var(--radius); background: transparent; color: #1a1a1a; cursor: pointer; font-size: 13px; }
 .btn-confirm-no:hover { background: var(--hover-bg); }
