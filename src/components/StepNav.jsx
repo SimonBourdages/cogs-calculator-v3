@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { createPortal } from 'react-dom';
 
 export default function StepNav({ steps, step, setStep, onStartNew }) {
   const [showConfirm, setShowConfirm] = useState(false);
@@ -23,7 +24,7 @@ export default function StepNav({ steps, step, setStep, onStartNew }) {
         <span className="step-label">Start New</span>
       </button>
 
-      {showConfirm && (
+      {showConfirm && createPortal(
         <div className="confirm-overlay" onClick={() => setShowConfirm(false)}>
           <div className="confirm-dialog" onClick={e => e.stopPropagation()}>
             <p>Are you sure you want to start over? All current data will be lost.</p>
@@ -36,7 +37,8 @@ export default function StepNav({ steps, step, setStep, onStartNew }) {
               </button>
             </div>
           </div>
-        </div>
+        </div>,
+        document.body
       )}
     </nav>
   );
