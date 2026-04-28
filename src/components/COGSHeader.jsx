@@ -4,7 +4,7 @@ export default function COGSHeader({ results }) {
   return (
     <header className="cogs-header">
       <div className="header-left">
-        <h1>COGS Calculator V3</h1>
+        <h1>ODSP COGS Calculator Vibe 3</h1>
         <span className="version-badge">v2 · FY 2027</span>
       </div>
       <div className="header-total">

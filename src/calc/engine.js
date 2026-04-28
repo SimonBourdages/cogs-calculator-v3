@@ -1,4 +1,4 @@
-// COGS Calculator V3 — Rates (FY27, matching RatesV2 sheet)
+// ODSP COGS Calculator Vibe 3 — Rates (FY27, matching RatesV2 sheet)
 export const RATES = {
   // Compute
   spoApiPerCore: 8.527 / 5.69,           // ~$1.499

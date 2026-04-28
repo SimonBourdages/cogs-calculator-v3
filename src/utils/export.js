@@ -36,7 +36,7 @@ export function exportCSV(featureName, contacts, apis, results) {
   const { breakdown, fyTotal, monthlyTotal } = results;
   const lines = [];
 
-  lines.push('COGS Calculator V3 - FY2027');
+  lines.push('ODSP COGS Calculator Vibe 3 - FY2027');
   lines.push(`Feature Name,${csvEscape(featureName)}`);
   lines.push(`Contacts,${csvEscape(contacts)}`);
   lines.push('');
@@ -74,7 +74,7 @@ export function exportExcel(featureName, contacts, apis, results) {
 
   // Summary sheet
   let summaryXml = '';
-  summaryXml += row([cell('COGS Calculator V3 - FY2027', 's')]);
+  summaryXml += row([cell('ODSP COGS Calculator Vibe 3 - FY2027', 's')]);
   summaryXml += row([cell('Feature Name', 's'), cell(featureName, 's')]);
   summaryXml += row([cell('Contacts', 's'), cell(contacts, 's')]);
   summaryXml += row([]);
