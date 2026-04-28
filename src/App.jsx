@@ -40,7 +40,7 @@ function App() {
     <div className="app">
       <COGSHeader results={results} />
       <div className="app-body">
-        <StepNav steps={activeSteps} step={step} setStep={setStep} />
+        <StepNav steps={activeSteps} step={step} setStep={setStep} onStartNew={state.resetAll} />
         <main className="main-content">
           {currentStepKey === 'impact' && (
             <ImpactStep

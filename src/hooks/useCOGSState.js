@@ -62,6 +62,17 @@ export function useCOGSState() {
     setOther(prev => ({ ...prev, [field]: Number(value) || 0 }));
   }, []);
 
+  const resetAll = useCallback(() => {
+    setFeatureName('');
+    setContacts('');
+    setApis([]);
+    setNetwork(EMPTY_NETWORK);
+    setStorage(EMPTY_STORAGE);
+    setOther(EMPTY_OTHER);
+    setStep(0);
+    setImpacts({ apis: false, network: false, storage: false, other: false });
+  }, []);
+
   const results = useMemo(
     () => calculateCOGS({ apis, network, storage, other }),
     [apis, network, storage, other]
@@ -76,6 +87,7 @@ export function useCOGSState() {
     other, updateOther,
     step, setStep,
     impacts, setImpacts,
+    resetAll,
     results,
   };
 }
